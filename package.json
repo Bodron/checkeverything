@@ -1,0 +1,52 @@
+{
+  "name": "check",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "scrape": "node scripts/refresh-catalog.mjs",
+    "scrape:clothing": "node scripts/refresh-clothing.mjs"
+  },
+  "dependencies": {
+    "@crawlee/cheerio": "^4.0.0",
+    "@crawlee/core": "^4.0.0",
+    "@crawlee/playwright": "^4.0.0",
+    "better-auth": "^1.7.30",
+    "cheerio": "^1.2.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "mongodb": "^7.10.0",
+    "next": "16.4.6",
+    "playwright": "^1.66.0",
+    "radix-ui": "^1.8.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "robots-parser": "^3.1.2",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "@tailwindcss/postcss": {
+      "postcss": "8.5.32"
+    },
+    "@typescript-eslint/eslint-plugin": {
+      "ignore": "7.0.13"
+    },
+    "minimatch@10": {
+      "brace-expansion": "5.0.12"
+    }
+  }
+}

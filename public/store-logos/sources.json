@@ -1,0 +1,177 @@
+{
+  "glovo": {
+    "file": "glovo.png",
+    "source": "https://glovoapp.com/apple-icon.png",
+    "website": "https://glovoapp.com/ro/ro/",
+    "contentType": "image/png",
+    "bytes": 8791
+  },
+  "zara": {
+    "file": "zara.png",
+    "source": "https://static.zara.net/stdstatic/10.27.0/images/apple-touch-icon.png",
+    "website": "https://www.zara.com/ro/ro/",
+    "contentType": "image/png",
+    "bytes": 3768
+  },
+  "wolt": {
+    "file": "wolt.png",
+    "source": "https://wolt-com-static-assets.wolt.com/apple-icon-180x180.png",
+    "website": "https://wolt.com",
+    "contentType": "image/png",
+    "bytes": 9088
+  },
+  "iasi": {
+    "file": "iasi.png",
+    "source": "https://iasi-delivery.ro/assets/icon/favicon-iasi-delivery.png",
+    "website": "https://iasi-delivery.ro/",
+    "contentType": "image/png",
+    "bytes": 1859
+  },
+  "olx": {
+    "file": "olx.png",
+    "source": "https://www.olx.ro/app/static/manifest/r/apple-touch-icon.png",
+    "website": "https://www.olx.ro/",
+    "contentType": "image/png",
+    "bytes": 5353
+  },
+  "massimodutti": {
+    "file": "massimodutti.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.massimodutti.com%2Fro%2F&sz=128",
+    "website": "https://www.massimodutti.com/ro/",
+    "contentType": "image/png",
+    "bytes": 1522
+  },
+  "hm": {
+    "file": "hm.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww2.hm.com%2Fro_ro%2F&sz=128",
+    "website": "https://www2.hm.com/ro_ro/",
+    "contentType": "image/png",
+    "bytes": 1405
+  },
+  "bershka": {
+    "file": "bershka.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.bershka.com%2Fro%2F&sz=128",
+    "website": "https://www.bershka.com/ro/",
+    "contentType": "image/png",
+    "bytes": 917
+  },
+  "lajumate": {
+    "file": "lajumate.ico",
+    "source": "https://lajumate.ro/favicon.ico",
+    "website": "https://lajumate.ro/",
+    "contentType": "image/x-icon",
+    "bytes": 8181
+  },
+  "autovit": {
+    "file": "autovit.png",
+    "source": "https://statics.autovit.ro/optimus-storage/a/autovitro/images/apple-touch-icon.png",
+    "website": "https://www.autovit.ro/",
+    "contentType": "image/png",
+    "bytes": 23151
+  },
+  "facebook": {
+    "file": "facebook.ico",
+    "source": "https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico",
+    "website": "https://www.facebook.com/",
+    "contentType": "image/x-icon",
+    "bytes": 20366
+  },
+  "emag": {
+    "file": "emag.png",
+    "source": "https://s13emagst.akamaized.net/layout/ro/images/apple-touch-icon.png",
+    "website": "https://www.emag.ro/",
+    "contentType": "image/png",
+    "bytes": 3966
+  },
+  "flanco": {
+    "file": "flanco.svg",
+    "source": "https://www.flanco.ro/static/version1796823095/frontend/Flanco/flancotheme/default/images/logo.svg",
+    "website": "https://www.flanco.ro/",
+    "contentType": "image/svg+xml",
+    "bytes": 4822
+  },
+  "altex": {
+    "file": "altex.jpg",
+    "source": "https://lcdn.altex.ro/render/static/altex/apple-touch-icon.png",
+    "website": "https://altex.ro/",
+    "contentType": "image/jpeg",
+    "bytes": 3224
+  },
+  "pcgarage": {
+    "file": "pcgarage.svg",
+    "source": "https://grgs.ro/images/custom_pages/z/0/logo-h.svg",
+    "website": "https://www.pcgarage.ro/",
+    "contentType": "image/svg+xml",
+    "bytes": 2490
+  },
+  "evomag": {
+    "file": "evomag.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.evomag.ro%2F&sz=128",
+    "website": "https://www.evomag.ro/",
+    "contentType": "image/png",
+    "bytes": 1229
+  },
+  "booking": {
+    "file": "booking.png",
+    "source": "https://www.google.com/s2/favicons?domain=booking.com&sz=128",
+    "website": "https://booking.com/",
+    "contentType": "image/png",
+    "bytes": 1023
+  },
+  "airbnb": {
+    "file": "airbnb.png",
+    "source": "https://www.google.com/s2/favicons?domain=airbnb.com&sz=128",
+    "website": "https://airbnb.com/",
+    "contentType": "image/png",
+    "bytes": 2225
+  },
+  "travelminit": {
+    "file": "travelminit.png",
+    "source": "https://www.google.com/s2/favicons?domain=travelminit.ro&sz=128",
+    "website": "https://travelminit.ro/",
+    "contentType": "image/png",
+    "bytes": 980
+  },
+  "googleflights": {
+    "file": "googleflights.png",
+    "source": "https://www.google.com/s2/favicons?domain=google.com&sz=128",
+    "website": "https://google.com/",
+    "contentType": "image/png",
+    "bytes": 2326
+  },
+  "skyscanner": {
+    "file": "skyscanner.png",
+    "source": "https://www.google.com/s2/favicons?domain=skyscanner.ro&sz=128",
+    "website": "https://skyscanner.ro/",
+    "contentType": "image/png",
+    "bytes": 2295
+  },
+  "vola": {
+    "file": "vola.png",
+    "source": "https://www.google.com/s2/favicons?domain=vola.ro&sz=128",
+    "website": "https://vola.ro/",
+    "contentType": "image/png",
+    "bytes": 1172
+  },
+  "kiwi": {
+    "file": "kiwi.png",
+    "source": "https://www.google.com/s2/favicons?domain=kiwi.com&sz=128",
+    "website": "https://kiwi.com/",
+    "contentType": "image/png",
+    "bytes": 1469
+  },
+  "custom-45057f71cc12ba7d7486": {
+    "file": "asos.png",
+    "source": "https://www.asos.com/apple-touch-icon.png",
+    "website": "https://www.asos.com/",
+    "contentType": "image/png",
+    "bytes": 7044
+  },
+  "custom-b8d44010c0d919e445c7": {
+    "file": "end.png",
+    "source": "https://www.endclothing.com/cdn/shop/files/end-favicon.png?crop=center&height=180&v=1766424987&width=180",
+    "website": "https://www.endclothing.com/",
+    "contentType": "image/png",
+    "bytes": 2830
+  }
+}

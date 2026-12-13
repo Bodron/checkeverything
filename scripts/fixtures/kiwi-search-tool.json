@@ -1,0 +1,105 @@
+{
+  "name": "search-flight",
+  "annotations": {
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true,
+    "readOnlyHint": true
+  },
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "flyFrom",
+      "flyTo",
+      "departureDate"
+    ],
+    "properties": {
+      "flyFrom": {
+        "maxLength": 100,
+        "minLength": 1,
+        "type": "string"
+      },
+      "flyTo": {
+        "maxLength": 100,
+        "minLength": 1,
+        "type": "string"
+      },
+      "departureDate": {
+        "maxLength": 10,
+        "type": "string"
+      },
+      "departureDateFlexDays": {
+        "maximum": 10,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "returnDate": {
+        "anyOf": [
+          {
+            "maxLength": 10,
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "returnDateFlexDays": {
+        "maximum": 10,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "adults": {
+        "ge": 1,
+        "le": 9,
+        "type": "integer"
+      },
+      "children": {
+        "maximum": 8,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "infants": {
+        "maximum": 4,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "cabinClass": {
+        "anyOf": [
+          {
+            "enum": [
+              "M",
+              "W",
+              "C",
+              "F"
+            ],
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "currency": {
+        "maxLength": 3,
+        "minLength": 1,
+        "type": "string"
+      },
+      "locale": {
+        "maxLength": 10,
+        "minLength": 1,
+        "type": "string"
+      },
+      "sort": {
+        "enum": [
+          "price",
+          "duration",
+          "quality",
+          "date",
+          "popularity"
+        ],
+        "type": "string"
+      }
+    }
+  }
+}

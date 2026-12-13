@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "nbHits": 621,
+      "nbPages": 18,
+      "hits": [
+        {
+          "title": "PICANTE Tailor Chain-Stitch Hoodie",
+          "handle": "picante-tailor-hoodie-p1642-wbk",
+          "inventory_available": true,
+          "market_pricing_gbp": {
+            "compare_at_price": 0,
+            "price": 155,
+            "price_range": "150:200",
+            "price_ratio": 1,
+            "variants_compare_at_price_max": null,
+            "variants_compare_at_price_min": null,
+            "variants_max_price": 155,
+            "variants_min_price": 155
+          },
+          "price": 0,
+          "product_image": "https://cdn.shopify.com/s/files/1/1011/8339/0034/files/85f6a8905adebe23b7faace6628bfaae72548054.jpg?v=1788610746"
+        },
+        {
+          "title": "PICANTE Senna Hoodie",
+          "handle": "picante-senna-hoodie-p1852-grm",
+          "inventory_available": true,
+          "market_pricing_gbp": {
+            "compare_at_price": 0,
+            "price": 155,
+            "price_range": "150:200",
+            "price_ratio": 1,
+            "variants_compare_at_price_max": null,
+            "variants_compare_at_price_min": null,
+            "variants_max_price": 155,
+            "variants_min_price": 155
+          },
+          "price": 0,
+          "product_image": "https://cdn.shopify.com/s/files/1/1011/8339/0034/files/eru7ngnv3ss3nub8dml5.jpg?v=1793722424"
+        }
+      ]
+    }
+  ]
+}
